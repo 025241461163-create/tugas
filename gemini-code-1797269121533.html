@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeXA PusPA Digital - Coach Digital ASN</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">NX</div>
+        <div>
+          <h1>NeXA PusPA Digital</h1>
+          <p>COACH DIGITAL ASN</p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <p>
+          <strong>NeXA</strong> adalah asisten AI untuk membantu eksplorasi topik,
+          penyusunan rencana aksi, dan pendampingan pembelajaran digital.
+        </p>
+      </div>
+
+      <div class="section-label">CONTOH PROMPT</div>
+      <div class="prompt-list">
+        <button class="prompt-item" data-prompt="Bantu saya mencari tema rencana aksi">
+          <span class="num">01</span>
+          <span>"Bantu saya mencari tema rencana aksi"</span>
+        </button>
+        <button class="prompt-item" data-prompt="Lanjutkan menjadi draft awal rencana aksi">
+          <span class="num">02</span>
+          <span>"Lanjutkan menjadi draft awal rencana aksi"</span>
+        </button>
+      </div>
+
+      <div class="sidebar-footer">
+        <details>
+          <summary>Ketentuan Penggunaan</summary>
+          <p>Gunakan untuk kebutuhan diskusi dan perancangan awal. Hindari memasukkan data sensitif.</p>
+        </details>
+        <details>
+          <summary>Hubungi Kami</summary>
+          <p>PusPA Digital • Versi Demo UI</p>
+        </details>
+      </div>
+    </aside>
+
+    <!-- Main Chat Area -->
+    <main class="main-area">
+      <div class="chat-container">
+        <div id="welcomeScreen" class="welcome-screen">
+          <div class="center-logo">NX</div>
+          <h2>Halo, saya NeXA</h2>
+          <p class="subtitle">
+            Coach Digital ASN. Sampaikan konteks kebutuhan Anda, NeXA akan membantu menentukan langkah pendampingan yang sesuai.
+          </p>
+
+          <div class="quick-chips">
+            <button class="chip" data-prompt="Bantu saya melakukan analisis kebutuhan Digital Leadership">
+              Analisis kebutuhan Digital Leadership
+            </button>
+            <button class="chip" data-prompt="Jelaskan regulasi RPL dan ketentuannya">
+              Regulasi RPL
+            </button>
+            <button class="chip" data-prompt="Bantu susun kerangka Rencana Aksi">
+              Rencana Aksi
+            </button>
+          </div>
+        </div>
+
+        <div id="messagesList" class="messages-list"></div>
+
+        <form id="chatForm" class="input-box">
+          <input
+            type="text"
+            id="userInput"
+            placeholder="Tulis pertanyaan Anda..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit" aria-label="Kirim">➤</button>
+        </form>
+        <p class="disclaimer">
+          AI dapat membuat kekeliruan. Jangan masukkan data pribadi, sensitif, atau informasi rahasia.
+        </p>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
